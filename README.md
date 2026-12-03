@@ -29,8 +29,8 @@
 
 ## 進め方
 
-1. **体験①：MML**（mml_simple.c → mml_tone.c → mml_waon.c）
-2. **体験②：ドット絵**（dot10 → … → dot17。書き換えるのは dot11・12・13・15）
+1. **体験①：MML**（mml_simple.c → mml_tone.c → mml_waon.c。どれも書き換えなしでそのまま動く）
+2. **体験②：ドット絵**（dot10 → … → dot17。書き換えるのは dot11・12・13・15。**答えは dot/answers/ にあるので、詰まったら見て先に進んでOK**）
 3. **自主制作**：kadai/kadai.c を自分の作品に書き換える
 4. **提出**：commit・push して、チェックアウトフォームに回答する
 
