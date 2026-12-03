@@ -1,0 +1,7 @@
+*.wav
+a.out
+*.out
+*.i
+.DS_Store
+dot/dot1[0-8]
+kadai/kadai
